@@ -1,1 +1,1 @@
-HHI
+[Schema](https://github.com/chakhoic/Binterest/wiki/Schema)
