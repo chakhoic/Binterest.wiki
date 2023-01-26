@@ -1,2 +1,2 @@
-[Feature List](https://github.com/chakhoic/Binterest/wiki/feature-list)
-[Schema](https://github.com/chakhoic/Binterest/wiki/Schema)
+1. [Feature List](https://github.com/chakhoic/Binterest/wiki/feature-list)
+2. [Schema](https://github.com/chakhoic/Binterest/wiki/Schema)
