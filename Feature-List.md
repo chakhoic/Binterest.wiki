@@ -4,7 +4,9 @@ Binterest is a pinterest clone that allows users to share and save pictures from
 
 2. New account creation, login, and guest/demo login (02/05, 2 days)
 Users can sign up, sign in, log out
+
 Users can use a demo login to try the site
+
 Users can't use certain features without logging in (posting, saving and commenting on pictures)
 
 3. Pins (02/07, 2 days)
