@@ -2,7 +2,7 @@ Welcome to the Binterest wiki!
 
 # Binterest Design Documents
 
-[Binterest Live](https://github.com/chakhoic/Binterest/wiki)
+[Binterest](https://github.com/chakhoic/Binterest/wiki)
 
 * [Feature List](https://github.com/chakhoic/Binterest/wiki/feature-list)
 * [Schema](https://github.com/chakhoic/Binterest/wiki/Schema)
