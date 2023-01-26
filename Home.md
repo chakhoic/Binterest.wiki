@@ -1,1 +1,2 @@
-Welcome to the Binterest wiki!
+# Welcome to the Binterest wiki!
+
