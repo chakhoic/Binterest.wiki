@@ -1,4 +1,4 @@
-``
+```
 ## HTML
 
 GET / - StaticPagesController#root
@@ -21,7 +21,7 @@ POST /api/chirps - creates a post
 PATCH /api/chirps/:id - edit a post
 DELETE /api/chirps/:id - remove a post
 
-``
+```
 
 likes
 POST /api/likes - like a post
