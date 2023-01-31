@@ -16,7 +16,7 @@ POST /api/session - log in
 DELETE /api/session - log out
 
 posts
-GET /api/chirps - returns relevant posts (filtered by data/params)
+GET /api/chirps - returns relevant posts (filtered by data/params like ownProps.match.params/otherId)
 GET /api/chirps/:id - returns post
 POST /api/chirps - creates a post
 PATCH /api/chirps/:id - edit a post
