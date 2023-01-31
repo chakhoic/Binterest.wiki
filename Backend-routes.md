@@ -1,11 +1,12 @@
-``` rails
+## HTML
 
-**HTML**
-
+```
 GET / - StaticPagesController#root
+```
 
-**API Endpoints**
+## API Endpoints
 
+```
 users
 GET /api/users - returns the user information of displayed posts and for the User Search feature
 POST /api/users - sign up
@@ -25,4 +26,5 @@ DELETE /api/chirps/:id - remove a post
 likes
 POST /api/likes - like a post
 DELETE /api/likes/:id - unlike a post
+
 ```
