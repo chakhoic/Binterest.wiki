@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## users
+## `users`
 
 | column name   | data type  | details               |
 |---------------|------------|---------------------------|
@@ -19,7 +19,7 @@
 + `has_many boards`
 + `has_many pins`
 
-## saves
+## `saves`
 
 | column name   | data type  | details                    |
 |---------------|------------|--------------------------------|
@@ -35,7 +35,7 @@
 + `belongs_to pin`
 + `belongs_to user`
 
-## board
+## `board`
 
 | column name   | data type  | details                    |
 |---------------|------------|--------------------------------|
@@ -51,7 +51,7 @@
 + `has_many pin`
 + `belongs_to user`
 
-## pins
+## `pins`
 
 | column name   | data type  | details                    |
 |---------------|------------|--------------------------------|
