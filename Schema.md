@@ -15,9 +15,9 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ has_many `saves`
-+ has_many `likes`
-+ has_many `posts`
++ `has_many saves`
++ `has_many boards`
++ `has_many pins`
 
 ## saves
 
@@ -25,17 +25,33 @@
 |---------------|------------|--------------------------------|
 | `id`          | bigint     | not null                       |
 | `user_id`     | string     | not null, indexed, foreign key |
-| `post_id`     | string     | not null, indexed, foreign key |
+| `pin_id`     | string     | not null, indexed, foreign key |
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
 + `user_id` references `users`
-+ `posts_id` references `posts`
-+ index on `[:post_id, :user_id], unique: true`
-+ `belongs_to post`
++ `pin_id` references `pins`
++ index on `[:pin_id, :user_id], unique: true`
++ `belongs_to pin`
 + `belongs_to user`
 
-## posts
+## board
+
+| column name   | data type  | details                    |
+|---------------|------------|--------------------------------|
+| `id`          | bigint     | not null                       |
+| `user_id`     | string     | not null, indexed, foreign key |
+| `pin_id`     | string     | not null, indexed, foreign key |
+| `created_at`  | datetime   | not null                       |
+| `updated_at`  | datetime   | not null                       |
+
++ `user_id` references `users`
++ `pin_id` references `pins`
++ index on `[:pin_id, :user_id], unique: true`
++ `has_many pin`
++ `belongs_to user`
+
+## pins
 
 | column name   | data type  | details                    |
 |---------------|------------|--------------------------------|
@@ -46,4 +62,5 @@
 
 + `author_id` references `users`
 + index on `author_id`
-+ belongs_to `author`
++ `belongs_to author`
++ `belongs_to board`
