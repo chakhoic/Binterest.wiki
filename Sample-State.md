@@ -1,7 +1,7 @@
 ```javascript
 {
   entities: {
-    posts: {
+    pins: {
       1: {
         id: 1,
         title: "Cat pic"
