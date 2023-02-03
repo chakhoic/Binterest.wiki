@@ -5,19 +5,19 @@
       1: {
         id: 1,
         title: "Cat pic"
-        imgUrl: "https://...",
+        img: AWS Amazon s3 Cloud Services,
         authorId: 1,
       },
       2: {
         id: 2,
         title: "Dog pic"
-        imgUrl: "https://...",
+        img: AWS Amazon s3 Cloud Services,
         authorId: 56,
       },
       3: {
         id: 3,
         title: "Frog pic"
-        imgUrl: "https://...",
+        img: AWS Amazon s3 Cloud Services,
         authorId: 56,
       }
     },
