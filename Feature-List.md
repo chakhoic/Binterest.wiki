@@ -11,6 +11,7 @@
 * Users can't use certain features without logging in (posting, saving and commenting on pictures)
 
 **3. Pins (02/07, 2 days) **
+
 * Logged in users can save pin to their board
 * Logged in user can save the pins into a folder of pins.  
 * Logged in user can upload a pin(picture).
