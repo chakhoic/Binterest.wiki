@@ -10,13 +10,13 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (posting, saving and commenting on pictures)
 
-****3. Pins (02/07, 2 days) ****
+**3. Pins (02/07, 2 days)**
 
 * Logged in users can save pin to their board
 * Logged in user can save the pins into a folder of pins.  
 * Logged in user can upload a pin(picture).
 
-****4. Board (02/09, 2 days) ****
+**4. Board (02/09, 2 days)**
 * Logged in users can render their saved pin page, where there are folders of pins
 
 **5. like / save (02/11, 1 day)**
