@@ -1,23 +1,23 @@
-* `/` 
+`/` 
 + component: splash
 
-* `/login` 
+`/login` 
 + component: SessionForm
 
-* `/signup` 
+`/signup` 
 + component: SessionForm
 
-* `/feed` 
+`/feed` 
 + homepage, component: PostIndex + PostIndexItem
 
-* `/user/:userId` 
+`/user/:userId` 
 + user profile, component: ProfileComponent + PostIndex + PostIndexItem
 
-* `/posts/new` 
+`/posts/new` 
 + create post, component: PostForm
 
-* `/posts/:postId` 
+`/posts/:postId` 
 + show post, component: PostShow
 
-* `/posts/:postId/edit` 
+`/posts/:postId/edit` 
 + update post, component: PostForm
