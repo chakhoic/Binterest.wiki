@@ -19,7 +19,7 @@
 **4. Board (02/09, 2 days)**
 * Logged in users can render their saved pin page, where there are folders of pins
 
-**5. like / save (02/11, 1 day)**
+**5. like / comment (02/11, 1 day)**
 * Users have a like and save a picture that they like.
 
 **6. Search & follow Users (02/12, 1 day)**
